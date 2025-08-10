@@ -18,6 +18,8 @@ O **Amigo Secreto** permite que você insira os nomes dos participantes e, com u
 - Deploy: hospedado em Vercel
 
 
+## Link do Jogo
 
+-https://challenger-amigo-secreto-icaro.vercel.app/
 
 
